@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(186, 157, 212);
+}
+
+.container{
+    // border: solid;
+    display: flex;
+    height: 100vh;
+    align-items: center;
+    justify-content: center;
+
+    h1{
+        color: navy;
+        margin-bottom: 0.5rem;
+    }
+
+    p{
+        margin-bottom: 1.2rem;
+    }
+}
+
+form{
+    display: flex;
+    //border: solid;
+    flex-direction: column;
+    
+    label{
+        margin-bottom: 0.3rem;
+    }
+    input{
+        padding: 0.8rem;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        margin-bottom: 1.2rem;
+    }
+    
+}
+
+button{
+    background-color: magenta;
+    color: white;
+    border: none;
+    padding: 0.9rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cadastro{
+    text-align: center;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+
+    a{
+        color: navy;
+        text-decoration: none;
+        font-weight: 600;
+
+        &:hover{
+            text-decoration: underline;
+        }
+    }
+}
+img{
+    width: 70vh;
+    height: 59.5vh;
+    border-bottom-left-radius: 20px;
+    border-top-left-radius: 20px;
+    ;
+}
+
+.Formulario{
+    // border: solid;
+    width: 70vh;
+    height: 59.5vh;
+    background-color: rgb(223, 216, 223);
+    padding: 3rem;
+
+    
+}
+
+// responsividade
+@media (max-width:700px){
+    img{
+        display: none;
+    }
+    .container{
+        flex-direction: column;
+    }
+
+    .Formulario{
+        width: 85vw;
+        border-radius: 20px;
+    }
+}
+
+@media (max-width:300px){
+    .Formulario{
+        padding: 1.5rem;
+    }
+}
